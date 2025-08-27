@@ -34,15 +34,19 @@ def show_main_menu():
     print("   9. Foundry vs OpenAI comparison")
     print("   10. Run complete Foundry evaluation")
     print()
+    print("🏛️  ARCHITECTURE COMPARISON:")
+    print("   11. Cloud vs Local Architecture Analysis")
+    print("   12. Quick Cloud Performance Test")
+    print()
     print("📋 REPORTS & DOCUMENTATION:")
-    print("   11. Generate comprehensive report")
-    print("   12. View experiment results summary")
-    print("   13. Show documentation")
+    print("   13. Generate comprehensive report")
+    print("   14. View experiment results summary")
+    print("   15. Show documentation")
     print()
     print("🛠️  UTILITIES:")
-    print("   14. Test basic connection")
-    print("   15. Clean up temporary files")
-    print("   16. Show project structure")
+    print("   16. Test basic connection")
+    print("   17. Clean up temporary files")
+    print("   18. Show project structure")
     print()
     print("   0. Exit")
     print()
@@ -274,6 +278,68 @@ def show_configuration():
         print(f"❌ Configuration error: {e}")
 
 
+def run_architecture_comparison():
+    """Run comprehensive cloud vs local architecture comparison"""
+    print("\n🏗️ CLOUD vs LOCAL ARCHITECTURE COMPARISON")
+    print("=" * 60)
+    print("This analysis will compare Azure cloud platform vs local model architecture")
+    print("Focus areas: latency, throughput, scaling, cost, reliability")
+    print()
+
+    try:
+        from scripts.architecture_comparison.cloud_vs_local_benchmark import (
+            CloudVsLocalBenchmark,
+        )
+
+        benchmark = CloudVsLocalBenchmark()
+
+        # Run async comparison
+        import asyncio
+
+        asyncio.run(benchmark.run_comprehensive_comparison())
+
+    except ImportError as e:
+        print(f"❌ Could not import benchmark module: {e}")
+        print("Running simplified comparison...")
+        run_quick_cloud_test()
+    except Exception as e:
+        print(f"❌ Error running architecture comparison: {e}")
+
+
+def run_quick_cloud_test():
+    """Run quick cloud performance test"""
+    print("\n🚀 QUICK CLOUD PERFORMANCE TEST")
+    print("=" * 50)
+    print("Testing Azure cloud latency and basic performance metrics")
+    print()
+
+    try:
+        # Import and run the standalone test logic
+        import subprocess
+        import sys
+
+        # Run the standalone test
+        result = subprocess.run(
+            [sys.executable, "standalone_azure_test.py"],
+            capture_output=True,
+            text=True,
+            cwd=".",
+        )
+
+        if result.returncode == 0:
+            print(result.stdout)
+        else:
+            print("❌ Error running test:")
+            print(result.stderr)
+
+    except Exception as e:
+        print(f"❌ Error running quick test: {e}")
+        print("Manual test recommendation:")
+        print("  1. Check Azure OpenAI connection")
+        print("  2. Test single request latency")
+        print("  3. Compare with local setup estimates")
+
+
 def main():
     """Main application loop"""
     while True:
@@ -321,23 +387,29 @@ def main():
 
                 run_evaluation()
             elif choice == "11":
+                # Cloud vs Local Architecture Analysis
+                run_architecture_comparison()
+            elif choice == "12":
+                # Quick Cloud Performance Test
+                run_quick_cloud_test()
+            elif choice == "13":
                 from scripts.reporting.report_generator import (
                     generate_comprehensive_report,
                 )
 
                 generate_comprehensive_report()
-            elif choice == "12":
-                show_results_summary()
-            elif choice == "13":
-                show_documentation()
             elif choice == "14":
-                utilities_menu()
+                show_results_summary()
             elif choice == "15":
-                clean_temporary_files()
+                show_documentation()
             elif choice == "16":
+                utilities_menu()
+            elif choice == "17":
+                clean_temporary_files()
+            elif choice == "18":
                 show_project_structure()
             else:
-                print("❌ Invalid choice. Please select 0-16.")
+                print("❌ Invalid choice. Please select 0-18.")
 
             if choice != "0":
                 input("\nPress Enter to continue...")
