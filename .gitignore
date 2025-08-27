@@ -1,0 +1,75 @@
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+azexp/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# VS Code
+.vscode/settings.json.local
+.vscode/launch.json
+
+# PyCharm
+.idea/
+
+# Database and large data files - DO NOT COMMIT
+archive/
+data/fine_tuning/*.jsonl
+data/processed/*.csv
+data/results/*.json
+*.csv
+*.jsonl
+
+# Keep directory structure but exclude large files
+!data/fine_tuning/.gitkeep
+!data/processed/.gitkeep
+!data/results/.gitkeep
+
+# Logs and temporary files
+*.log
+*.tmp
+*_temp.py
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Old backup files
+README_OLD.md

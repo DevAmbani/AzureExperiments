@@ -1,0 +1,15 @@
+{
+    "python.defaultInterpreterPath": "./azexp/bin/python",
+    "python.formatting.provider": "black",
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "jupyter.kernels.excludePythonEnvironments": [],
+    "files.associations": {
+        "*.yaml": "yaml",
+        "*.yml": "yaml"
+    },
+    "python.terminal.activateEnvironment": true,
+    "python.analysis.extraPaths": [
+        "./src"
+    ]
+}
