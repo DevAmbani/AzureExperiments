@@ -17,9 +17,9 @@ Your deployed models performance:
 
 | Model             | Cost/Request | Latency | Performance                    |
 | ----------------- | ------------ | ------- | ------------------------------ |
-| **GPT-4.1-Mini**  | $0.000016    | 0.308s  | 🏆 **89% cheaper, 53% faster** |
-| **GPT-4o**        | $0.000520    | 0.253s  | 🔥 Premium quality, fastest    |
-| **GPT-3.5-Turbo** | $0.000143    | 0.658s  | 📈 Baseline (85% accuracy)     |
+| **GPT-4.1-Mini**  | $0.000016    | 0.308s  |  **89% cheaper, 53% faster** |
+| **GPT-4o**        | $0.000520    | 0.253s  |  Premium quality, fastest    |
+| **GPT-3.5-Turbo** | $0.000143    | 0.658s  |  Baseline (85% accuracy)     |
 
 **Winner: GPT-4.1-Mini** - Massive cost savings with better performance!
 
@@ -104,10 +104,9 @@ All guides and results are in the `docs/` folder:
 
 ## 🏆 Key Findings
 
-1. **GPT-4.1-Mini is the winner** - 89% cost reduction, 53% faster
-2. **Fine-tuning potential** - 5-8% accuracy improvement for $6
-3. **Azure AI Foundry** - Better for complex ML workflows
-4. **Model switching** - Instant switching between deployments
+1. **Fine-tuning potential** - 5-8% accuracy improvement for $6
+2. **Azure AI Foundry** - Better for complex ML workflows
+3. **Model switching** - Instant switching between deployments
 
 ## 🚀 Getting Started
 
@@ -121,10 +120,12 @@ All guides and results are in the `docs/` folder:
 **The AG News dataset is required for fine-tuning experiments:**
 
 1. Download AG News CSV files:
+
    - `train.csv` (~120K samples)
    - `test.csv` (~7.6K samples)
 
 2. Place them in the `archive/` directory:
+
    ```bash
    archive/
    ├── train.csv
@@ -138,6 +139,7 @@ All guides and results are in the `docs/` folder:
    ```
 
 **Dataset Sources:**
+
 - [AG News CSV on GitHub](https://github.com/mhjabreel/CharCNN_Keras/tree/master/data/ag_news_csv)
 - Original: [AG's News Topic Classification Dataset](http://groups.di.unipi.it/~gulli/AG_corpus_of_news_articles.html)
 
